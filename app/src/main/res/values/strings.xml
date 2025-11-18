@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DatePlus</string>
+    <string-array name="dp_periods">
+        <item>Days</item>
+        <item>Weeks</item>
+        <item>Months</item>
+    </string-array>
+</resources>
